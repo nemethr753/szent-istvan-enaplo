@@ -1,0 +1,9 @@
+E-SZIMG 2.10.0 – telepítés
+1. Készíts adatbázis-biztonsági mentést.
+2. A 2.9 után futtasd a külön mellékelt E_SZIMG_2_10_frissites.sql fájlt a Supabase SQL Editorban.
+3. A ZIP tartalmát (nem a ZIP-et) töltsd fel a GitHub main ág gyökerébe. A korábbi fájlokat azonos névnél cseréld le.
+4. A GitHub Pages közzététele után indítsd újra az E-SZIMG-t. Új EXE nem szükséges.
+
+Tanmenet: DOCX, XLSX, ODT, ODS, TXT, CSV, TSV, MD, JSON. Legfeljebb 8 MB, 1000 automatikusan felismert téma. A táblázatban az Óraszám és Téma (vagy Az óra témája) fejlécek ajánlottak. PDF, szkennelt kép és régi bináris DOC/XLS közvetlen importja nincs. Másold be a témákat a szövegmezőbe vagy konvertáld a fájlt. A dokumentum feldolgozása helyben történik, a jóváhagyott témalista kerül az adatbázisba. Korábbi tanmenetet ellenőrizni és menteni kell az automatikus előtöltéshez. A kitöltés nem naplózza automatikusan a tanóra megtartását; tanári mentés szükséges. A sorszám a jelenlegi órarendből és naptárból számolt, az újonnan mentett óránál rögzül; korábbi órarendverziók eltérései miatt pontatlan lehet.
+Hiányzások: Osztályközösség > Hiányzások. Szűrés osztályra, tanulóra és állapotra. Jelölj ki 1–200 rögzített mulasztást, válassz állapotot és igazolási típust, majd ments. Csak a 2.9 jelenléti táblában lévő mulasztásokat kezeli, régebbi bejegyzéseket nem töröl. A gondviselői igazolás kerete a házirendtől függ. A késések percei külön láthatók; automatikus jogszabályi összesítési és értesítési folyamat nincs.
+Fiktív adatokkal végzett böngészőteszt: DOCX, XLSX import, hiányzás igazolási űrlap, küldendő adatok. JavaScript szintaktikai ellenőrzés sikeres. Élő SQL-migráció és a valódi hozzáférés-ellenőrzés tesztelése nem történt. Bemutató alkalmazás, valódi tanulói adatokhoz még nem alkalmas.
